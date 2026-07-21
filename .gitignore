@@ -1,0 +1,28 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE configuration
+.vscode/
+!/.vscode/settings.json
+.idea/
+
+# Environment variables
+.env
+*.env
+
+# Large raster files (exceed GitHub's 100MB file limit)
+*.tif
+*.tif.ovr
